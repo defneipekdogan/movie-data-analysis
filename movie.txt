@@ -1,0 +1,4 @@
+budget;title;type;directors;rating;unused;year;genres;votes;top250;mustsee;url
+300000;Night Ferry;Film;A. Deniz;7.5;;2024;Drama,Mystery;310;N;Y;https://example.org/ferry
+120000;Fog Line;Film;B. Ada;8.1;;2022;Drama;580;N;N;https://example.org/fog
+210000;Open Window;Film;A. Deniz,B. Ada;6.9;;2025;Comedy;110;N;N;https://example.org/window
